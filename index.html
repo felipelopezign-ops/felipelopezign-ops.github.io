@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe López · Desarrollador Full Stack</title>
+<meta name="description" content="Portafolio de Felipe López, Desarrollador Full Stack: Next.js, React, TypeScript, Supabase/PostgreSQL, Docker. Plataforma Velum y experiencia en Up Crop.">
+<meta property="og:title" content="Felipe López · Desarrollador Full Stack">
+<meta property="og:description" content="Next.js · React · TypeScript · Supabase/PostgreSQL · Docker · Expo">
+<meta property="og:image" content="assets/modulos.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">Felipe López</a>
+    <nav>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#velum">Proyecto Velum</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <p class="eyebrow">Portafolio</p>
+  <h1>Felipe López Valdebenito</h1>
+  <p class="role">Desarrollador Full Stack</p>
+  <p class="lead">Desarrollo productos web completos: levanto requerimientos con el cliente, diseño la base de datos, programo el frontend y el backend, documento, hago code review y QA, y entrego. Tengo experiencia construyendo software a medida para empresas agrícolas.</p>
+  <p class="meta">📍 Talcahuano, Región del Biobío · dispuesto a trasladarme a Santiago</p>
+  <div class="cta">
+    <a class="btn primary" href="assets/CV_Felipe_Lopez_Desarrollador_FullStack.pdf" download>Descargar CV (PDF)</a>
+    <a class="btn" href="https://www.linkedin.com/in/felipe-lopez-5a523037b/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/felipelopezign-ops" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="mailto:felipe.lopezign@gmail.com">Email</a>
+  </div>
+</section>
+
+<section id="experiencia" class="band">
+  <div class="wrap">
+    <h2>Experiencia</h2>
+    <article class="job">
+      <div class="job-head">
+        <h3>Up Crop</h3>
+        <span class="date">jul. 2025 – sept. 2026</span>
+      </div>
+      <p class="job-role">Desarrollador → Product Manager → CTO (único responsable de TI)</p>
+      <ol class="steps">
+        <li><b>Desarrollador:</b> apps de terreno y dashboards para el agro: estados fenológicos, bodegas fitosanitarias, estimación de cosecha, calidad en cosecha y trazabilidad terreno → packing → despacho.</li>
+        <li><b>Product Manager:</b> por mi desempeño pasé a liderar el desarrollo de la plataforma: levantamiento de requerimientos, priorización y reuniones con clientes.</li>
+        <li><b>CTO / único TI:</b> proyectos de punta a punta, con desarrollo frontend y backend, base de datos, documentación, code review, QA y entregas, usando metodologías ágil y cascada.</li>
+      </ol>
+      <p>Software a medida para empresas agrícolas y agroexportadoras. Proyecto destacado: un sistema a medida para un equipo de 12 personas, entregado en 3 meses.</p>
+    </article>
+  </div>
+</section>
+
+<section id="velum" class="wrap">
+  <h2>Proyecto: Velum</h2>
+  <p class="sub">Plataforma modular de gestión agrícola · proyecto propio desarrollado · <a href="https://velumcorp.cl" target="_blank" rel="noopener">velumcorp.cl</a></p>
+  <p>Una sola plataforma multi-cliente que junta campo, calidad, packing, personas, costos y comercio exterior. Lo que se registra en terreno queda con su cuartel, su fecha y su autor, y llega a calidad, costos y despacho sin volver a transcribirlo. El código es privado; aquí muestro qué construí y cómo.</p>
+
+  <div class="stats">
+    <div><b>475</b><span>commits (~87 % propios)</span></div>
+    <div><b>245</b><span>migraciones SQL versionadas</span></div>
+    <div><b>111 / 139</b><span>tablas con seguridad por fila (RLS)</span></div>
+    <div><b>~340</b><span>políticas RLS</span></div>
+    <div><b>30+</b><span>módulos</span></div>
+  </div>
+  <p class="note">Cifras medidas con la API de GitHub sobre el repositorio privado del proyecto (jun–oct 2026).</p>
+
+  <figure><img src="assets/modulos.jpg" alt="Módulos de Velum: estimación de cosecha, fenología, bodega fitosanitaria, costos, calidad, trazabilidad y personal" loading="lazy"><figcaption>Módulos de la plataforma (datos de ejemplo ficticios)</figcaption></figure>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Arquitectura</h3>
+      <ul>
+        <li><b>Next.js + React + TypeScript</b> con server actions y rutas API</li>
+        <li><b>Supabase / PostgreSQL</b>: Auth, Storage, migraciones y funciones SQL</li>
+        <li><b>Microservicio PHP en Docker</b> para integrar el SII (compras, ventas y devengo de gastos)</li>
+        <li><b>App de terreno</b> en Expo / React Native, con manejo de conectividad</li>
+        <li><b>IA por módulo</b> (Vercel AI SDK): responde con los datos del cliente y respeta sus permisos</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Seguridad y datos</h3>
+      <ul>
+        <li><b>RLS multi-tenant:</b> cada empresa solo ve sus datos, también por acceso directo a la API</li>
+        <li><b>Cuenta principal y subusuarios</b> con permisos por módulo, widget y campo</li>
+        <li><b>Políticas por operación</b> (lectura, creación, edición, borrado)</li>
+        <li><b>Auditoría</b> de acciones y límite de intentos de inicio de sesión</li>
+        <li>Credenciales y certificados fuera del repositorio</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <figure><img src="assets/cierres.jpg" alt="Cierre de cosecha, control de calidad firmado y alerta fitosanitaria" loading="lazy"><figcaption>Cierre de cosecha, calidad firmada y alertas (datos ficticios)</figcaption></figure>
+    <figure><img src="assets/ia.jpg" alt="Asistente de IA por módulo" loading="lazy"><figcaption>Asistente de IA por módulo (ejemplo ficticio)</figcaption></figure>
+  </div>
+  <figure><img src="assets/mapa.jpg" alt="Mapa de cuarteles de un fundo de ejemplo" loading="lazy"><figcaption>Mapa del fundo, cuartel por cuartel (datos de ejemplo)</figcaption></figure>
+
+  <h3 class="mt">Módulos</h3>
+  <ul class="tags">
+    <li>Estados fenológicos</li><li>Estimación y plan de cosecha</li><li>Registro de terreno</li><li>Riego</li><li>Gestión de labores</li><li>Bodega fitosanitaria</li><li>Control de calidad</li><li>Certificación y protocolos</li><li>Packing y planta</li><li>Trazabilidad</li><li>Personal y cuadrillas</li><li>Contratistas</li><li>Costos y gastos (devengo SII)</li><li>Flujo de caja</li><li>Liquidaciones</li><li>Comercial</li><li>Comercio exterior</li><li>Bóveda documental</li><li>Formación</li><li>IA por módulo</li>
+  </ul>
+
+  <h3 class="mt">Actividad de desarrollo</h3>
+  <figure><img src="assets/commits-por-semana.png" alt="Gráfico de commits por semana entre junio y octubre de 2026" loading="lazy"><figcaption>475 commits entre el 3 de junio y el 14 de octubre de 2026 (fuente: API de GitHub)</figcaption></figure>
+</section>
+
+<section id="stack" class="band">
+  <div class="wrap">
+    <h2>Stack</h2>
+    <div class="stackgrid">
+      <div><h4>Frontend</h4><p>Next.js · React · TypeScript · Tailwind CSS</p></div>
+      <div><h4>Backend</h4><p>Node.js · NestJS · APIs REST · PHP · Python (básico)</p></div>
+      <div><h4>Datos</h4><p>Supabase · PostgreSQL · SQL · migraciones · RLS</p></div>
+      <div><h4>Móvil</h4><p>Expo · React Native</p></div>
+      <div><h4>DevOps</h4><p>Docker · Git y GitHub · CI/CD con GitHub · Google Cloud · Vercel</p></div>
+      <div><h4>IA</h4><p>LLMs vía Vercel AI SDK · desarrollo asistido con Cursor</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Educación</h2>
+  <ul class="edu">
+    <li><b>Analista Programador</b>, INACAP <span class="date">2025</span></li>
+    <li><b>Técnico en Telecomunicaciones</b>, INACAP, con formación Cisco CCNA <span class="date">2022 – 2024</span></li>
+  </ul>
+</section>
+
+<section id="contacto" class="band">
+  <div class="wrap contact">
+    <h2>Contacto</h2>
+    <p><a href="mailto:felipe.lopezign@gmail.com">felipe.lopezign@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/felipe-lopez-5a523037b/" target="_blank" rel="noopener">linkedin.com/in/felipe-lopez-5a523037b</a> · <a href="https://github.com/felipelopezign-ops" target="_blank" rel="noopener">github.com/felipelopezign-ops</a></p>
+    <p><a class="btn primary" href="assets/CV_Felipe_Lopez_Desarrollador_FullStack.pdf" download>Descargar CV (PDF)</a></p>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">© 2026 Felipe López Valdebenito · Las capturas usan datos de ejemplo ficticios.</footer>
+</body>
+</html>
